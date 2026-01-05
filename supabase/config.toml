@@ -1,0 +1,4 @@
+project_id = "xdwjevuckoottfzyvsco"
+
+[functions.analyze-fashion]
+verify_jwt = false
